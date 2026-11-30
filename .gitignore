@@ -30,8 +30,22 @@ Desktop.ini
 004-系統匯出之差假紀錄/
 backups/
 dist/
+# Python caches
 __pycache__/
 *.pyc
+**/*.pyc
+**__pycache__**
+
+# Temporary scratch test files
+scratch/test_*.py
+scratch/run_*.py
+scratch/modQuery_*.bas
+scratch/update_*.py
+scratch/render_*.py
+scratch/enable_*.py
+scratch/fix_*.py
+scratch/execute_*.py
+scratch/learning_report.txt
 
 # Generated copies
 [0-9]*-差假大批查詢工具.xlsm

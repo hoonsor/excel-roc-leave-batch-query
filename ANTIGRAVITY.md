@@ -27,6 +27,7 @@
 *   `tests/`：放置 VBA 測試巨集（用於執行單元測試的測試子程序）。
 *   `docs/`：放置專案相關說明文件與已去識別化之清冊樣式預覽圖（`docs/style_previews/`）。
 *   `STYLE_PATTERNS_LOG.md` 與 `已處理樣式圖鑑.html`：放置歷次學習驗證通過之 PDF 清冊樣式轉換規則與視覺化圖鑑網頁。
+*   `scratch/`：工作流自動化與測試腳本（包含 `#請假查詢` 核心腳本 `leave_query_workflow.py`）。
 *   `templates/`：放置含巨集的 Excel 範本檔（`.xlsm` 或 `.xltm`）。
 *   `.agents/`：放置專案特定的 AI 規則與協同代理配置。
 
